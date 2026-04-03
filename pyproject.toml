@@ -1,0 +1,24 @@
+[project]
+name = "laba-2-task-model"
+version = "0.1.0"
+description = "Лабораторная работа №2: модель задачи, дескрипторы и property"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+    "pytest-cov>=5.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--cov=src --cov-report=term-missing --cov-fail-under=80"
+
+[tool.coverage.run]
+omit = [
+    "src/main.py",
+    "src/__init__.py",
+]
